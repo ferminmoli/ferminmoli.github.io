@@ -1,0 +1,97 @@
+/* CV print styles. Source for assets/cv/*.pdf; regenerate with build_cv.py. */
+
+/* Static instances of the site's variable font (assets/fonts), so the PDF
+   embeds regular outline fonts with proper text instead of Type 3 glyphs. */
+@font-face { font-family: "Bricolage CV"; src: url("fonts/bricolage-grotesque-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Bricolage CV"; src: url("fonts/bricolage-grotesque-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Bricolage CV"; src: url("fonts/bricolage-grotesque-750.woff2") format("woff2"); font-weight: 750; }
+
+@page { size: A4; margin: 12mm 15mm 12mm 15mm; }
+
+:root {
+  --ink: #0e0e0e;
+  --soft: #4a4a47;
+  --rule: #cfcfc8;
+  --green: #1e7a55;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Bricolage CV", "Helvetica Neue", Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.33;
+  font-kerning: normal;
+}
+
+a { color: inherit; text-decoration: none; }
+p { margin: 0; orphans: 3; widows: 3; }
+ul { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3 { margin: 0; line-height: 1.15; }
+
+/* Header */
+.cv-head { display: flex; align-items: center; gap: 14pt; padding-bottom: 9pt; border-bottom: 2.5pt solid var(--ink); }
+.cv-head .photo { flex: none; width: 78pt; height: 78pt; border-radius: 6pt; object-fit: cover; filter: grayscale(1); }
+.cv-head .head-text { flex: 1; min-width: 0; }
+.cv-head h1 { font-size: 25pt; font-weight: 750; letter-spacing: -0.025em; line-height: 1; }
+.cv-head .role { margin-top: 4pt; font-size: 13pt; font-weight: 600; }
+.cv-head .where { margin-top: 2pt; color: var(--soft); }
+.contact { display: flex; flex-wrap: wrap; gap: 2pt 14pt; margin-top: 7pt; font-size: 9.8pt; }
+.contact li { white-space: nowrap; }
+.contact b { font-weight: 600; margin-right: 3pt; }
+.contact a { color: var(--ink); border-bottom: .6pt solid var(--rule); }
+
+/* Sections */
+section { margin-top: 10pt; }
+section > h2 {
+  font-size: 10pt; font-weight: 750; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--green);
+  padding-bottom: 3pt; margin-bottom: 6pt;
+  border-bottom: .8pt solid var(--rule);
+  break-after: avoid;
+}
+
+.summary-text { color: var(--ink); }
+
+/* Jobs and projects */
+.item { margin-top: 8pt; break-inside: avoid; }
+.item:first-of-type { margin-top: 0; }
+.item.long { break-inside: auto; }
+.item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; break-after: avoid; }
+.item-head h3 { font-size: 11.2pt; font-weight: 750; }
+.item-head .date { flex: none; color: var(--soft); font-size: 10pt; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.item .org { color: var(--soft); font-weight: 400; break-after: avoid; }
+.item .org strong { color: var(--ink); font-weight: 750; }
+.item .desc { margin-top: 3pt; }
+.item .tech { margin-top: 3pt; color: var(--soft); font-size: 9.8pt; }
+.item .tech b { color: var(--ink); font-weight: 600; }
+
+.bullets { margin-top: 4pt; }
+.bullets li { position: relative; padding-left: 11pt; margin-top: 2.4pt; }
+.bullets li::before { content: ""; position: absolute; left: 1pt; top: .55em; width: 4pt; height: 4pt; background: var(--green); }
+
+/* Compact project list */
+.projects .item { margin-top: 5pt; }
+.projects .item-head h3 { font-size: 10.8pt; }
+.compact .desc { margin: 0; }
+.compact .pname { font-weight: 750; font-size: 10.8pt; }
+.links { color: var(--soft); font-size: 9.8pt; }
+.links a { color: var(--ink); border-bottom: .6pt solid var(--rule); white-space: nowrap; }
+
+/* Skills */
+.skills { display: grid; grid-template-columns: 30mm 1fr; gap: 3pt 8pt; }
+.skills dt { font-weight: 600; }
+.skills dd { margin: 0; color: var(--ink); }
+
+/* Education and languages side by side would break single-column ATS parsing; keep them stacked. */
+.edu .item-head h3 { font-size: 10.8pt; }
+.langs { display: flex; gap: 18pt; }
+.langs b { font-weight: 600; }
+
+@media screen {
+  body { max-width: 178mm; margin: 12mm auto; padding: 0 4mm; }
+}

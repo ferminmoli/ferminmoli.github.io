@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Fermín Molinuevo — CV</title>
+  <meta name="author" content="Fermín Molinuevo">
+  <meta name="description" content="CV of Fermín Molinuevo, Senior Software Engineer.">
+  <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+
+<header class="cv-head">
+  <img class="photo" src="../fermin.jpg" alt="Fermín Molinuevo">
+  <div class="head-text">
+  <h1>Fermín Molinuevo</h1>
+  <p class="role">Senior Software Engineer</p>
+  <p class="where">Roldán, Santa Fe, Argentina. Working remotely.</p>
+  <ul class="contact">
+    <li><b>Email</b><a href="mailto:fermin.molinuevo@gmail.com">fermin.molinuevo@gmail.com</a></li>
+    <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/ferm%C3%ADn-molinuevo-76023b67/">linkedin.com/in/fermín-molinuevo-76023b67</a></li>
+    <li><b>GitHub</b><a href="https://github.com/ferminmoli">github.com/ferminmoli</a></li>
+    <li><b>Portfolio</b><a href="https://ferminmoli.github.io/">ferminmoli.github.io</a></li>
+  </ul>
+  </div>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p class="summary-text">Senior software engineer at iSeatz since 2019, working on travel, booking and loyalty platforms, with technical leadership responsibilities since late 2022. I care about systems a team can run and trust. Outside of work I build products of my own, like MOZIC, a platform for musicians.</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <article class="item long">
+    <div class="item-head"><h3>Senior Software Engineer</h3><span class="date">Oct 2019 – Present</span></div>
+    <p class="org"><strong>iSeatz</strong> · Remote</p>
+    <p class="desc">Travel, booking and loyalty technology, working remotely with a team in the US. I joined as a senior developer and, since late 2022, have also taken on technical leadership responsibilities, without a formal lead title. I work with developers, QA, business analysts, product and technical leads.</p>
+    <ul class="bullets">
+      <li>Build Elixir and Phoenix services since 2024: APIs, PostgreSQL, caching with Redis and Nebulex, Broadway pipelines on SQS and Oban background jobs.</li>
+      <li>Started an Architecture Hub to bring technical documentation into one place: built a proof of concept with Astro and Starlight, then published it internally, where technical leads received it well.</li>
+      <li>Built Sumo Logic dashboards for p95 latency, errors, versions and outliers, and work on service observability and diagnosis with OpenTelemetry.</li>
+      <li>Documented the rules for LaunchDarkly feature flags and prepared an automated review for flag requests: names, keys, tags, environments, rollout and expiry.</li>
+      <li>Features and fixes across booking, travel insurance and loyalty integrations, including points accrual, rules for minor passengers, order customisation, pricing and payment authentication.</li>
+      <li>Reorganised test suites and improved functional coverage, reproduce issues with QA, and push for verifying changes locally before approving them.</li>
+      <li>Contributed to a playbook for enabling new markets and to YAML-based configuration improvements, and containerised the local stack with Docker Compose.</li>
+      <li>From 2019 to 2023, Ruby on Rails development for digital commerce and loyalty products, including work on application performance and database efficiency.</li>
+    </ul>
+    <p class="tech"><b>Technologies:</b> Elixir, Phoenix, PostgreSQL, Redis, Nebulex, Broadway, SQS, Oban, OpenSearch, OpenTelemetry, Sumo Logic, LaunchDarkly, ExUnit, GitHub Actions; earlier Ruby on Rails.</p>
+  </article>
+
+  <article class="item">
+    <div class="item-head"><h3>Senior Developer</h3><span class="date">Jul 2017 – Aug 2020</span></div>
+    <p class="org"><strong>Digital Solutions</strong> · Miami, FL, USA</p>
+    <p class="desc">Business applications in .NET and JavaScript: a winery management and invoicing system for Santa Margherita, an international Italian wine group, and a company intern management system.</p>
+    <p class="tech"><b>Technologies:</b> .NET, ASP.NET MVC, SQL Server, AngularJS, jQuery, IIS.</p>
+  </article>
+
+  <article class="item">
+    <div class="item-head"><h3>Semi-Senior, then Senior Developer</h3><span class="date">Apr 2015 – Oct 2018</span></div>
+    <p class="org"><strong>Velocity Partners</strong> · Rosario, Argentina</p>
+    <p class="desc">Core applications for building inspections, across front end and back end. Earlier, migrated applications to new environments for an electrical company and TransCanada and automated their build and deployment with PowerShell.</p>
+    <p class="tech"><b>Technologies:</b> .NET, ASP.NET MVC, SQL Server, AngularJS, Angular, Ionic, TeamCity, Octopus Deploy, Scrum.</p>
+  </article>
+
+  <article class="item">
+    <div class="item-head"><h3>Developer, then Semi-Senior Developer</h3><span class="date">Aug 2012 – Sep 2014</span></div>
+    <p class="org"><strong>Globant</strong> · Rosario, Argentina</p>
+    <p class="desc">Enterprise applications for a large client, front end and back end, including an application that recommends the best product for each customer, with UML documentation and database modelling. Earlier, a Microsoft application that tested Windows 8 (Metro) apps automatically.</p>
+    <p class="tech"><b>Technologies:</b> .NET, ASP.NET MVC, WCF, SQL Server, Microsoft Dynamics CRM, AngularJS, Knockout.js, PowerShell, Agile.</p>
+  </article>
+</section>
+
+<section class="projects">
+  <h2>Side projects</h2>
+
+  <article class="item">
+    <div class="item-head"><h3>MOZIC</h3><span class="date">Live, early access</span></div>
+    <p class="desc">A platform for musicians and the music scene: songs, setlists, rehearsals, room bookings and classes in one place, with a public directory of artists, rehearsal rooms, studios, teachers and services by city. I define and prioritise the product, design and build it, make the technical and infrastructure decisions, and talk directly with potential users.</p>
+    <p class="tech"><b>Stack:</b> Next.js, PostgreSQL on Neon, Vercel, Cloudflare R2, offline-ready PWA. <span class="links">· <a href="https://www.mozic.app/en">mozic.app</a></span></p>
+  </article>
+
+  <article class="item compact">
+    <div class="item-head"><p class="desc"><strong class="pname">Tabular LiveView.</strong> Open-source data table component for Phoenix LiveView: filtering, sorting, full-text search, pagination and CSV export, with a demo app. <span class="links">Elixir, Phoenix LiveView · <a href="https://github.com/ferminmoli/tabular_live_view">Code</a> · <a href="https://github.com/ferminmoli/tabular_live_view_demo">Demo app</a></span></p><span class="date">2025</span></div>
+  </article>
+
+  <article class="item compact">
+    <div class="item-head"><p class="desc"><strong class="pname">Unifilar.</strong> Generates electrical single-line diagrams as SVG from a JSON configuration, with automatic layout, standard symbols and schema validation. <span class="links">TypeScript, SVG, Zod · <a href="https://github.com/ferminmoli/unifilar-v2">Code</a></span></p><span class="date">2025</span></div>
+  </article>
+
+  <article class="item compact">
+    <div class="item-head"><p class="desc"><strong class="pname">Angular Admin Dashboard.</strong> Open-source admin dashboard starter for Angular 17 and 18 with Tailwind CSS, MIT licensed. <span class="links"><a href="https://angular-18-admin.vercel.app">Demo</a> · <a href="https://github.com/ferminmoli/angular-18-admin">Code</a></span></p><span class="date">2023–2024</span></div>
+  </article>
+
+  <article class="item compact">
+    <div class="item-head"><p class="desc"><strong class="pname">NgTabular.</strong> A data table plugin example for Angular, the counterpart of Tabular LiveView. Work in progress. <span class="links">Angular, TypeScript · <a href="https://ng-tabular.vercel.app">Demo</a> · <a href="https://github.com/ferminmoli/ng-tabular">Code</a></span></p><span class="date">2024</span></div>
+  </article>
+
+  <article class="item compact">
+    <div class="item-head"><p class="desc"><strong class="pname">Angular + Phoenix.</strong> Starter app with a Phoenix backend and an Angular 18 frontend in TypeScript. <span class="links"><a href="https://github.com/ferminmoli/angular-phoenix">Code</a></span></p><span class="date">2024</span></div>
+  </article>
+
+  <article class="item compact">
+    <div class="item-head"><p class="desc"><strong class="pname">TENIO.</strong> Co-founded a mobile app to organise amateur tennis tournaments. Past project. <span class="links">Ruby on Rails, Ionic</span></p><span class="date">2018–2023</span></div>
+  </article>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Current</dt>
+    <dd>Elixir, Phoenix, PostgreSQL, Redis, Nebulex, Broadway, SQS, Oban, OpenSearch, OpenTelemetry, Sumo Logic, LaunchDarkly, ExUnit, GitHub Actions, Docker Compose, Next.js</dd>
+    <dt>Earlier</dt>
+    <dd>Ruby on Rails, .NET, ASP.NET MVC, WCF, SQL Server, Angular, AngularJS, Ionic, jQuery, Knockout.js, PowerShell, TeamCity, Octopus Deploy, IIS</dd>
+    <dt>Side projects</dt>
+    <dd>TypeScript, Phoenix LiveView, Tailwind CSS, Zod, Neon, Vercel, Cloudflare R2, PWA</dd>
+  </dl>
+</section>
+
+<section class="edu">
+  <h2>Education</h2>
+  <article class="item">
+    <div class="item-head"><h3>Systems Engineering</h3><span class="date">2007 – 2012</span></div>
+    <p class="org"><strong>Universidad Tecnológica Nacional</strong> · Rosario · Bachelor’s degree (Ingeniería en Sistemas de Información)</p>
+  </article>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <ul class="langs">
+    <li><b>Spanish</b> Native</li>
+    <li><b>English</b> Advanced</li>
+  </ul>
+</section>
+
+</body>
+</html>

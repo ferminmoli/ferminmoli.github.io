@@ -14,6 +14,7 @@ script.js           Marks the section being read in the nav (optional; the site 
 assets/             Favicon, social images, portrait, MOZIC screenshot, music covers
 assets/tech.svg     Tech logos for the chips (Simple Icons, CC0)
 assets/fonts/       Bricolage Grotesque (variable, self-hosted, SIL OFL; see OFL.txt)
+assets/cv/          CV in English and Spanish: HTML sources, cv.css, the PDFs and build_cv.py
 sitemap.xml         Both language URLs with hreflang
 robots.txt
 .nojekyll           Serve files as-is (skip Jekyll)
@@ -35,6 +36,9 @@ publishes them.
 - If you change the social cards, replace `assets/og.png` and `assets/og-es.png`
   (1200×630).
 - When content changes meaningfully, update `<lastmod>` in `sitemap.xml`.
+- The CV PDFs are generated from `assets/cv/cv-en.html` and `assets/cv/cv-es.html`.
+  Keep them in sync with the pages, then run `python3 assets/cv/build_cv.py`
+  (needs `pip install playwright` and `python -m playwright install chromium`).
 
 ## Preview locally
 
